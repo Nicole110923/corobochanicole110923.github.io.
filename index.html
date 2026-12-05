@@ -1,0 +1,162 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MARISCOS COROBOCHA | El sabor del mar</title>
+  <link rel="stylesheet" href="paginaprincipal.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <header class="encabezado">
+    <div class="contenedor-logo">
+      <img src="logo.png" alt="Logo Mariscos Corobocha" class="logo" />
+    </div>
+
+    <p class="eslogan">El auténtico sabor del mar, directo a tu mesa.</p>
+
+    <nav class="menu">
+      <a href="menu.html">Menú</a>
+      <a href="contacto.html">Contacto</a>
+      <a href="registro.html">Registrarse</a>
+      <a href="carritodecompras.html">Carrito</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="catalogo">
+      <h2>🦐 Nuestros platillos destacados 🦐</h2>
+
+      <div class="catalogo">
+
+        <div class="libro">
+          <a href="ceviche.html">
+            <img src="ceviche.png" class="imagen-libro" alt="Ceviche de camarón" />
+            <div class="info-libro">
+              <h2>Ceviche de Camarón</h2>
+              <p><strong>Ingredientes:</strong> Camarón, tomate, cebolla, pepino y limón.</p>
+              <p><strong>Categoría:</strong> Mariscos frescos</p>
+              <p><strong>Precio:</strong> $180</p>
+            </div>
+          </a>
+          <button class="agregar-carrito" data-nombre="Ceviche de Camarón" data-precio="180">Agregar al carrito</button>
+          <button class="boton-comprar-ahora" data-nombre="Ceviche de Camarón" data-precio="180">Comprar</button>
+        </div>
+
+        <div class="libro">
+          <a href="aguachile.html">
+            <img src="aguachile.png" class="imagen-libro" alt="Aguachile verde" />
+            <div class="info-libro">
+              <h2>Aguachile Verde</h2>
+              <p><strong>Ingredientes:</strong> Camarón, pepino, cebolla, limón y chile.</p>
+              <p><strong>Categoría:</strong> Especialidades</p>
+              <p><strong>Precio:</strong> $220</p>
+            </div>
+          </a>
+          <button class="agregar-carrito" data-nombre="Aguachile Verde" data-precio="220">Agregar al carrito</button>
+          <button class="boton-comprar-ahora" data-nombre="Aguachile Verde" data-precio="220">Comprar</button>
+        </div>
+
+        <div class="libro">
+          <a href="coctel.html">
+            <img src="coctel.png" class="imagen-libro" alt="Cóctel de camarón" />
+            <div class="info-libro">
+              <h2>Cóctel de Camarón</h2>
+              <p><strong>Ingredientes:</strong> Camarón, salsa coctelera, aguacate y limón.</p>
+              <p><strong>Categoría:</strong> Cócteles</p>
+              <p><strong>Precio:</strong> $160</p>
+            </div>
+          </a>
+          <button class="agregar-carrito" data-nombre="Cóctel de Camarón" data-precio="160">Agregar al carrito</button>
+          <button class="boton-comprar-ahora" data-nombre="Cóctel de Camarón" data-precio="160">Comprar</button>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="catalogo">
+      <h2>🔥 Promociones especiales 🔥</h2>
+
+      <div class="catalogo">
+
+        <div class="libro">
+          <a href="tostadas.html">
+            <img src="tostadas.png" class="imagen-libro" alt="Tostadas de ceviche" />
+            <div class="info-libro">
+              <h2>Tostadas de Ceviche</h2>
+              <p><strong>Ingredientes:</strong> Ceviche fresco, aguacate y tostadas.</p>
+              <p><strong>Precio original:</strong> $120</p>
+              <p><strong>Descuento:</strong> 25%</p>
+              <p><strong>Precio con descuento:</strong> $90</p>
+            </div>
+          </a>
+          <button class="agregar-carrito" data-nombre="Tostadas de Ceviche" data-precio="90">Agregar al carrito</button>
+          <button class="boton-comprar-ahora" data-nombre="Tostadas de Ceviche" data-precio="90">Comprar</button>
+        </div>
+
+        <div class="libro">
+          <a href="pescado.html">
+            <img src="pescado.png" class="imagen-libro" alt="Pescado empanizado" />
+            <div class="info-libro">
+              <h2>Pescado Empanizado</h2>
+              <p><strong>Ingredientes:</strong> Filete de pescado, empanizado y guarnición.</p>
+              <p><strong>Precio original:</strong> $200</p>
+              <p><strong>Descuento:</strong> 25%</p>
+              <p><strong>Precio con descuento:</strong> $150</p>
+            </div>
+          </a>
+          <button class="agregar-carrito" data-nombre="Pescado Empanizado" data-precio="150">Agregar al carrito</button>
+          <button class="boton-comprar-ahora" data-nombre="Pescado Empanizado" data-precio="150">Comprar</button>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <div id="carrito-flotante" onclick="window.location.href='carritodecompras.html'">
+    🛒 <span id="contador-carrito">0</span>
+  </div>
+
+  <footer>
+    <p>Contáctanos:</p>
+
+    <div class="redes">
+      <a href="https://www.instagram.com/" target="_blank"><i class="fab fa-instagram"></i></a>
+      <a href="https://www.tiktok.com/" target="_blank"><i class="fab fa-tiktok"></i></a>
+      <a href="https://wa.me/56666666666" target="_blank"><i class="fab fa-whatsapp"></i></a>
+      <a href="mailto:corobocha@gmail.com"><i class="fas fa-envelope"></i></a>
+    </div>
+
+    <p>&copy; 2025 Mariscos Corobocha - Todos los derechos reservados</p>
+  </footer>
+
+  <script src="carro.js"></script>
+
+  <script>
+    document.querySelectorAll('.boton-comprar-ahora').forEach(boton => {
+      boton.addEventListener('click', () => {
+        const nombre = boton.getAttribute('data-nombre');
+        const precio = parseFloat(boton.getAttribute('data-precio'));
+
+        const producto = {
+          nombre,
+          precio,
+          cantidad: 1
+        };
+
+        localStorage.setItem(
+          'productoCompraDirecta',
+          JSON.stringify(producto)
+        );
+
+        window.location.href = 'compra.html';
+      });
+    });
+  </script>
+
+</body>
+</html>
